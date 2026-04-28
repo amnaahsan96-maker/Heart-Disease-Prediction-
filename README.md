@@ -118,6 +118,8 @@ Run all cells step by step
 ## Conclusion
 This internship project successfully demonstrates the application of machine learning techniques for predicting heart disease using Logistic Regression. The model achieved strong performance across key evaluation metrics such as accuracy, precision, F1-score, and ROC-AUC, indicating its effectiveness in classification tasks.
 
+Author:Bushra Shaukat
+
 Through this project, important skills were developed, including data preprocessing, exploratory data analysis (EDA), feature scaling, and model evaluation. Visualizations like the ROC curve and confusion matrix provided clear insights into the model’s behavior and performance.
 
 Overall, this project reflects a solid understanding of the complete machine learning workflow and serves as a strong foundation for building more advanced predictive models in the future.
